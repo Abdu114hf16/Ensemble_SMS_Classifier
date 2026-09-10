@@ -68,3 +68,40 @@ This project was completed as part of the Udacity Supervised Learning Course, ex
 
 **Author:** Abdullah Alshammari  
 **Email:** abdullah_tecch@gmail.com
+
+## This is phase 2 of 2
+
+Phase 1 builds the Naive Bayes baseline these ensembles are measured against:
+<https://github.com/Abdu114hf16/Naive_Bayes_SMS_Classifier>
+
+## What the comparison actually showed
+
+Read the accuracy column alone and all four models look similar. Read recall
+and they are not remotely the same system: the boosting model scored 0.927
+accuracy with **0.476 recall**, missing more spam than it caught. The random
+forest reached perfect precision in this test but 0.849 recall, letting roughly
+one spam message in seven through.
+
+The probabilistic baseline held the best balance and is the one to ship. That
+is the argument against ever evaluating a classifier on a single metric.
+
+## Limitations
+
+- 5,572 messages, collected some time ago. Spam language adapts.
+- Precision of 1.000 is a property of **this test set**, not a guarantee. Read
+  it as "no false positives were observed here".
+- A random split can overestimate robustness given near-duplicate messages.
+- Bag-of-words discards word order, equally for every model compared.
+- No monitoring for drift, adversarial rewording, multilingual input or sender
+  reputation.
+
+## Case study
+
+A full write-up: the business question, the method, the evidence, and what the
+result does not support.
+
+<https://alshammari.dev/projects/sms-spam-model-comparison/>
+
+## License
+
+MIT. See [LICENSE](LICENSE).
